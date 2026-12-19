@@ -1,6 +1,6 @@
 # Sobres sorpresa del quiosco de doña Teresa
 
-Hay proyectos serios y luego está esto. ¿Qué esconde esta tierna ancianita en los sobres? Déjate llevar, sucumbe a la tentación. Un guiño a aquellos sobres sorpresa que comprábamos de niños en los quioscos, aquí pasado por el filtro bizarro de la inexistente Factoría Bisturí S.L.: nada de augurios ni horóscopos, solo regalos ficticios, vales imposibles y alguna que otra trastada de mostrador.
+Hay proyectos serios y luego está esto. ¿Qué esconde esta tierna ancianita en los sobres? Déjate llevar, sucumbe a la tentación. Un guiño a aquellos sobres sorpresa que comprábamos de niños en los quioscos, aquí pasado por el filtro bizarro de la inexistente Factoría Bisturí S.L.:regalos ficticios, vales imposibles y alguna que otra trastada de mostrador.
 
 Entra aquí: usa el enlace de GitHub Pages que aparece en **About** (o visita directamente https://eceprian.github.io/sobres-quiosco-teresa/).
 
