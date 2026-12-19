@@ -473,6 +473,7 @@
         let lastGlobalCookies = 0;
         let copyResetTimer = null;
         let reactionAudioTimer = null;
+        let pendingReactionCleanup = null;
         let openModalTimer = null;
         let isOpeningFortune = false;
 
@@ -872,14 +873,22 @@
             audioEl.play().catch(e => console.log(logLabel));
         }
 
-        function openFortune(cookieState = null) {
-            if (isOpeningFortune) return;
-            isOpeningFortune = true;
-
+        function cancelPendingReaction() {
             if (reactionAudioTimer) {
                 clearTimeout(reactionAudioTimer);
                 reactionAudioTimer = null;
             }
+            if (typeof pendingReactionCleanup === "function") {
+                pendingReactionCleanup();
+                pendingReactionCleanup = null;
+            }
+        }
+
+        function openFortune(cookieState = null) {
+            if (isOpeningFortune) return;
+            isOpeningFortune = true;
+
+            cancelPendingReaction();
             if (openModalTimer) {
                 clearTimeout(openModalTimer);
                 openModalTimer = null;
@@ -889,15 +898,40 @@
 
             triggerCookieShake(cookieState);
 
-            soundCrush.currentTime = 0;
-            soundCrush.play().catch(e => console.log("Audio rasgado bloqueado"));
-
-            incrementGlobalCookies();
-
             const chosen = drawFortune();
             const copyBtn = document.getElementById('copyBtn');
             if (copyResetTimer) clearTimeout(copyResetTimer);
             copyBtn.innerText = "📋 Copiar frase";
+
+            const reactionAudioEl = chosen && chosen.tipo === "negativo" ? soundFart : soundApplause;
+            const reactionLogLabel = chosen && chosen.tipo === "negativo"
+                ? "Audio reacción negativa bloqueado"
+                : "Audio reacción positiva bloqueado";
+
+            let reactionTriggered = false;
+            const triggerReaction = () => {
+                if (reactionTriggered) return;
+                reactionTriggered = true;
+                cancelPendingReaction();
+                if (chosen) {
+                    playReactionSound(reactionAudioEl, reactionLogLabel);
+                }
+            };
+
+            const onCrushEnded = () => triggerReaction();
+            soundCrush.addEventListener("ended", onCrushEnded, { once: true });
+            pendingReactionCleanup = () => {
+                soundCrush.removeEventListener("ended", onCrushEnded);
+            };
+
+            soundCrush.currentTime = 0;
+            soundCrush.play().catch(() => {
+                // Si el navegador bloquea o falla el rasgado, el margen de seguridad dispara la reacción.
+            });
+
+            reactionAudioTimer = setTimeout(triggerReaction, 1400);
+
+            incrementGlobalCookies();
 
             const openDelayMs = prefersReducedMotion ? 0 : 190;
 
@@ -919,22 +953,15 @@
 
                 const companionElement = document.getElementById('companionImg');
                 const stageElement = document.getElementById('modalStage');
-                const reactionDelayMs = 320;
 
                 if (chosen.tipo === "negativo") {
                     companionElement.src = "negativo-egb.png";
                     stageElement.classList.remove("is-positivo");
                     stageElement.classList.add("is-negativo");
-                    reactionAudioTimer = setTimeout(() => {
-                        playReactionSound(soundFart, "Audio reacción negativa bloqueado");
-                    }, reactionDelayMs);
                 } else {
                     companionElement.src = "positivo-egb.png";
                     stageElement.classList.remove("is-negativo");
                     stageElement.classList.add("is-positivo");
-                    reactionAudioTimer = setTimeout(() => {
-                        playReactionSound(soundApplause, "Audio reacción positiva bloqueado");
-                    }, reactionDelayMs);
                 }
 
                 document.getElementById('fortuneModal').style.display = 'flex';
@@ -943,10 +970,12 @@
         }
 
         function closeModal() {
+            cancelPendingReaction();
             document.getElementById('fortuneModal').style.display = 'none';
         }
 
         function closeModalDirect() {
+            cancelPendingReaction();
             document.getElementById('fortuneModal').style.display = 'none';
         }
 
