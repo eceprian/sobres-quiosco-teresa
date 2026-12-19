@@ -420,7 +420,7 @@
                 <img id="companionImg" class="modal-companion" src="" alt="Doña Teresa">
             </div>
 
-            <div id="fortuneText" class="fortune-strip">Cargando augurio...</div>
+            <div id="fortuneText" class="fortune-strip">Cargando sorpresas...</div>
             <div id="streakNote"></div>
 
             <div class="modal-buttons">
@@ -445,8 +445,8 @@
         ];
 
         const fallbackFrases = [
-            { tipo: "positivo", texto: "Hoy el universo te debe un café gratis y cero dramas." },
-            { tipo: "negativo", texto: "Tu Wi-Fi se acordará de tu existencia justo cuando más prisa tengas." }
+            { tipo: "positivo", texto: "Vale por un café caliente sin cola y con doña Teresa de buen humor." },
+            { tipo: "negativo", texto: "Vale por una moneda de cinco duros que siempre cae de canto en el peor momento." }
         ];
 
         const streakPhrases = {
@@ -937,7 +937,7 @@
 
             openModalTimer = setTimeout(() => {
                 if (!chosen) {
-                    document.getElementById('fortuneText').innerText = "Cargando sorpresas o archivo vacío...";
+                    document.getElementById('fortuneText').innerText = "Cargando sorpresas...";
                     const streakEl = document.getElementById('streakNote');
                     if (streakEl) {
                         streakEl.textContent = "";
@@ -985,15 +985,15 @@
             }
         });
 
-        function buildShareMessage(prediccionActual) {
-            const frase = (prediccionActual || "").trim();
+        function buildShareMessage(regaloActual) {
+            const regalo = (regaloActual || "").trim();
             const streakEl = document.getElementById('streakNote');
             const racha = (streakEl && streakEl.style.display !== 'none' && streakEl.textContent.trim())
                 ? `\n${streakEl.textContent.trim()}`
                 : "";
             return (
-                "✨ ¡Mira el sobre que me ha tocado en Sobres sorpresa del quiosco de doña Teresa! ✉️✨\n\n" +
-                "👉 *" + frase + "* 👈" + racha + "\n\n" +
+                "✨ ¡Mira el regalo que me ha tocado en Sobres sorpresa del quiosco de doña Teresa! ✉️✨\n\n" +
+                "👉 *" + regalo + "* 👈" + racha + "\n\n" +
                 "Abre tu sobre aquí: " + GAME_URL
             );
         }
@@ -1005,7 +1005,7 @@
 
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(msg).then(() => {
-                    copyBtn.innerText = "¡Copiada!";
+                    copyBtn.innerText = "¡Copiado!";
                     resetCopyButtonSoon(copyBtn);
                 }).catch(() => fallbackCopy(msg, copyBtn));
             } else {
@@ -1022,7 +1022,7 @@
             ta.select();
             try {
                 document.execCommand('copy');
-                btn.innerText = "¡Copiada!";
+                btn.innerText = "¡Copiado!";
             } catch (e) {
                 btn.innerText = "No se pudo";
             }
@@ -1031,13 +1031,13 @@
         }
 
         function shareOnWhatsAppPrincipal() {
-            const texto = "¡Ven a abrir tu sobre en Sobres sorpresa del quiosco de doña Teresa, una tontunez de FACTORÍA BISTURÍ S.L.! ✉️✨ Pruébalo aquí: " + GAME_URL;
+            const texto = "¡Ven a abrir tu sobre sorpresa en el quiosco de doña Teresa, una tontunez de FACTORÍA BISTURÍ S.L.! ✉️✨ Pruébalo aquí: " + GAME_URL;
             window.open("https://api.whatsapp.com/send?text=" + encodeURIComponent(texto), "_blank");
         }
 
         function shareOnWhatsAppFortune() {
-            const prediccionActual = document.getElementById('fortuneText').innerText;
-            const texto = buildShareMessage(prediccionActual);
+            const regaloActual = document.getElementById('fortuneText').innerText;
+            const texto = buildShareMessage(regaloActual);
             window.open("https://api.whatsapp.com/send?text=" + encodeURIComponent(texto), "_blank");
         }
     </script>
