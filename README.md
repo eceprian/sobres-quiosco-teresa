@@ -1,6 +1,6 @@
 # Sobres sorpresa del quiosco de doña Teresa
 
-Hay proyectos serios y luego está esto. ¿Qué esconde esta tierna ancianita en los sobres? Déjate llevar, sucumbe a la tentación. Un guiño a aquellos sobres sorpresa que comprábamos de niños en los quioscos, aquí pasado por el filtro bizarro de la inexistente Factoría Bisturí S.L.:regalos ficticios, vales imposibles y alguna que otra trastada de mostrador.
+Hay proyectos serios y luego está esto. ¿Qué esconde esta tierna ancianita en los sobres? Déjate llevar, sucumbe a la tentación. Un guiño a aquellos sobres sorpresa que comprábamos de niños en los quioscos, aquí pasado por el filtro bizarro de la inexistente Factoría Bisturí S.L.: regalos ficticios, vales imposibles y alguna que otra trastada de mostrador.
 
 Entra aquí: usa el enlace de GitHub Pages que aparece en **About** (o visita directamente https://eceprian.github.io/sobres-quiosco-teresa/).
 
@@ -22,7 +22,7 @@ Ofrecer una experiencia web estática, rápida y sin registro para revivir el su
 - Contadores externos: Abacus (`factoriabisturi_sobresquioscoteresa` para `visitas` y `sobres`, con respaldo en `localStorage`).
 
 ## Mantenimiento
-- **Añadir contenido:** edita `sorpresas.txt` con una entrada por línea usando `(+) ` o `+|` para lo favorable y `(-) ` o `-|` para lo puñetero.
+- **Añadir contenido:** edita `sorpresas.txt` con una entrada por línea usando `(+) ` o `+|` para lo favorable y `(-) ` o `-|` para lo puñetero; si falla la carga del archivo, entrará en juego el respaldo interno del código.
 - **Orden y equilibrio:** mantén primero el bloque completo de `(+)` y detrás el de `(-)`, procurando conservar la misma cantidad de entradas en ambos lados.
 - **Probar antes de publicar:** ábrelo con un servidor local (no solo con doble clic) para comprobar bien la carga de `sorpresas.txt` y los audios.
 - **Publicar:** haz commit del cambio y espera a que GitHub Pages actualice.
