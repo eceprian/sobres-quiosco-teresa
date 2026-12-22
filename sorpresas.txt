@@ -111,6 +111,54 @@
 (+) Vale por un pase de cortesía para saltarte la explicación de cómo funciona la cafetera nueva.
 (+) ¡Felicidades! Te ha tocado una ficha de carro de supermercado que nunca se atasca ni chirría.
 (+) Vale por una siesta de camión con el motor al ralentí en un área de servicio sin ruido de obras.
+(+) ¡Felicidades! Te ha tocado un bolígrafo de tinta azul que escribe incluso boca arriba en el sofá.
+(+) Vale por un abono de temporada para que la tostadora no queme el borde ni una sola vez.
+(+) ¡Felicidades! Te ha tocado un imán de recuerdo de Benidorm con termómetro que marca la temperatura real.
+(+) Vale por una exención oficial de contestar «¿qué tal el calor?» durante todo agosto.
+(+) ¡Felicidades! Te ha tocado un par de posavasos de metacrilato con vistas a un pantano que nadie ha visitado.
+(+) Vale por un turno extra de aire acondicionado en el coche antes de llegar al semáforo.
+(+) ¡Felicidades! Te ha tocado un bote de pegamento en barra que desliza como mantequilla sin dejar grumos.
+(+) Vale por una tregua de diez minutos frente a las notificaciones de «tu paquete está en reparto».
+(+) ¡Felicidades! Te ha tocado una pinza de la ropa de madera que aguanta hasta un edredón en día de cierzo.
+(+) Vale por un salvoconducto de doña Teresa para pedir media ración sin justificar el hambre.
+(+) ¡Felicidades! Te ha tocado un calendario de pared de una cooperativa agrícola con fotos de tractores épicos.
+(+) Vale por un descuento instantáneo en culpabilidad por haber comprado otra libreta que no vas a usar.
+(+) ¡Felicidades! Te ha tocado un bote de aceite de oliva en miniatura con etiqueta de «edición de bolsillo».
+(+) Vale por un abono de temporada para que la puerta del horno no se empañe ni al hacer asados.
+(+) ¡Felicidades! Te ha tocado una brújula de llavero que siempre encuentra el norte de la nevera.
+(+) Vale por una exención oficial de dar explicaciones cuando el ascensor se para entre plantas.
+(+) ¡Felicidades! Te ha tocado un juego de cartas de baraja española con el as de oros plastificado dos veces.
+(+) Vale por un turno extra de agua caliente justo cuando ya tienes la cabeza cubierta de espuma.
+(+) ¡Felicidades! Te ha tocado una cinta métrica de modista que nunca se enrolla de golpe en los dedos.
+(+) Vale por un salvoconducto de doña Teresa para pedir pan de ayer sin que nadie te mire mal.
+(+) ¡Felicidades! Te ha tocado un silbato de plástico con bola de corcho que suena limpio hasta en la playa.
+(+) Vale por un crédito instantáneo de calma para esperar a que el microondas termine su cuenta atrás.
+(+) ¡Felicidades! Te ha tocado una libreta de tapas de cartón gris que aguanta cualquier café derramado.
+(+) Vale por una rebaja inmediata en el remordimiento de guardar un cable «por si acaso».
+(-) ¡Felicidades! Te ha tocado un bote de aceite en miniatura que suda grasa por la rosca desde el primer día.
+(-) Vale por un recargo de mostrador por intentar pagar con un billete doblado en cuatro esquinas.
+(-) ¡Felicidades! Te ha tocado una brújula de llavero que apunta sistemáticamente hacia el cubo de la basura.
+(-) Vale por una inspección de inventario de tapas de bolígrafo huérfanas con informe por duplicado.
+(-) ¡Felicidades! Te ha tocado una baraja española a la que le faltan los tres sotas y sobran dos caballos.
+(-) Vale por una prórroga de espera en la ventanilla porque el sistema «se está actualizando».
+(-) ¡Felicidades! Te ha tocado una cinta métrica que se retrae como un látigo justo al soltar el botón.
+(-) Vale por un trámite de urgencia para justificar por qué has comprado tres limones en oferta.
+(-) ¡Felicidades! Te ha tocado un silbato de plástico con la bola pegada al fondo que solo hace un suspiro.
+(-) Vale por una penalización por haber dicho «yo lo arreglo» sin tener destornillador a mano.
+(-) ¡Felicidades! Te ha tocado una libreta de tapas grises que se abre siempre por la página de la lista de la compra.
+(-) Vale por una ronda de aclaraciones sobre qué significa «estoy en ello» desde las nueve de la mañana.
+(-) ¡Felicidades! Te ha tocado un bolígrafo de tinta azul que solo pinta en el dorso de la mano.
+(-) Vale por un recargo de mostrador por intentar abrir un sobre con los dientes delante de testigos.
+(-) ¡Felicidades! Te ha tocado un imán de recuerdo que se despega de la nevera cada vez que cierras la puerta.
+(-) Vale por una inspección de inventario de calcetines desemparejados con acta notarial.
+(-) ¡Felicidades! Te ha tocado un par de posavasos que se quedan pegados al culo del vaso como ventosas.
+(-) Vale por una prórroga de espera en la cola de la farmacia porque el de delante pide consejo vital.
+(-) ¡Felicidades! Te ha tocado un bote de pegamento seco con la rosca soldada por siglos de olvido.
+(-) Vale por un trámite de urgencia para explicar por qué has guardado una bolsa llena de bolsas.
+(-) ¡Felicidades! Te ha tocado una pinza de la ropa que se parte por la mitad justo al apretarla.
+(-) Vale por una penalización por haber leído las instrucciones después de montar el mueble al revés.
+(-) ¡Felicidades! Te ha tocado un calendario de pared que ya viene con el mes de noviembre tachado en rojo.
+(-) Vale por una ronda de aclaraciones sobre qué significa «te lo mando luego» en horario de tarde.
 (-) ¡Felicidades! Te ha tocado un abanico de propaganda que se queda bloqueado a medio abrir con un chasquido seco.
 (-) Vale por un recargo de mostrador por intentar pagar un café con un billete que parece un mapa del tesoro.
 (-) ¡Felicidades! Te ha tocado una linterna de llavero cuya pila solo tiene carga para confirmar que está descargada.
